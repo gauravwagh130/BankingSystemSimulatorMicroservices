@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: ApiGateWay
+
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: AccountService
+              uri: lb://ACCOUNTSERVICE
+              predicates:
+                - Path=/api/accounts/**
+
+            - id: TransactionService
+              uri: lb://TRANSACTIONSERVICE
+              predicates:
+                - Path=/api/transactions/**
+
+            - id: notification-service
+              uri: lb://NotificationService
+              predicates:
+                - Path=/api/notifications/**
+
+server:
+  port: 8080
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka

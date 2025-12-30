@@ -1,0 +1,472 @@
+00:23:25 | INFO  | notificationservice |  | o.h.validator.internal.util.Version | HV000001: Hibernate Validator 8.0.3.Final
+00:23:25 | INFO  | notificationservice |  | c.b.n.NotificationServiceApplication | Starting NotificationServiceApplication using Java 21.0.7 with PID 19944 (D:\BankingMicroservices\NotificationService\target\classes started by Gaura in D:\BankingMicroservices)
+00:23:25 | INFO  | notificationservice |  | c.b.n.NotificationServiceApplication | No active profile set, falling back to 1 default profile: "default"
+00:23:25 | INFO  | notificationservice |  | o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor | Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+00:23:25 | INFO  | notificationservice |  | o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor | For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+00:23:26 | INFO  | notificationservice |  | o.s.cloud.context.scope.GenericScope | BeanFactory id=cc5df228-2ea8-3f5b-ba85-7d122cf11cb2
+00:23:26 | INFO  | notificationservice |  | o.s.b.w.e.tomcat.TomcatWebServer | Tomcat initialized with port 8083 (http)
+00:23:27 | INFO  | notificationservice |  | o.a.coyote.http11.Http11NioProtocol | Initializing ProtocolHandler ["http-nio-8083"]
+00:23:27 | INFO  | notificationservice |  | o.a.catalina.core.StandardService | Starting service [Tomcat]
+00:23:27 | INFO  | notificationservice |  | o.a.catalina.core.StandardEngine | Starting Servlet engine: [Apache Tomcat/10.1.49]
+00:23:27 | INFO  | notificationservice |  | o.a.c.c.C.[Tomcat].[localhost].[/] | Initializing Spring embedded WebApplicationContext
+00:23:27 | INFO  | notificationservice |  | o.s.b.w.s.c.ServletWebServerApplicationContext | Root WebApplicationContext: initialization completed in 1716 ms
+00:23:28 | INFO  | notificationservice |  | o.s.cloud.commons.util.InetUtils | Cannot determine local hostname
+00:23:29 | WARN  | notificationservice |  | o.s.b.d.a.OptionalLiveReloadServer | Unable to start LiveReload server
+00:23:30 | INFO  | notificationservice |  | o.s.cloud.commons.util.InetUtils | Cannot determine local hostname
+00:23:30 | INFO  | notificationservice |  | o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration | Eureka HTTP Client uses RestTemplate.
+00:23:30 | WARN  | notificationservice |  | o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger | Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+00:23:30 | INFO  | notificationservice |  | o.s.b.a.e.web.EndpointLinksResolver | Exposing 1 endpoint beneath base path '/actuator'
+00:23:30 | INFO  | notificationservice |  | o.s.c.n.eureka.InstanceInfoFactory | Setting initial instance status as: STARTING
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Initializing Eureka in region us-east-1
+00:23:30 | INFO  | notificationservice |  | c.n.d.s.r.aws.ConfigClusterResolver | Resolving eureka endpoints via configuration
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Disable delta property : false
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Single vip registry refresh property : null
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Force full registry fetch : false
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Application is null : false
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Registered Applications size is zero : true
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Application version is -1: true
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Getting all instance registry info from the eureka server
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | The response status is 200
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Starting heartbeat executor: renew interval is: 30
+00:23:30 | INFO  | notificationservice |  | c.n.discovery.InstanceInfoReplicator | InstanceInfoReplicator onDemand update allowed rate per min is 4
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Discovery Client initialized at timestamp 1767120810762 with initial instances count: 3
+00:23:30 | INFO  | notificationservice |  | o.s.c.n.e.s.EurekaServiceRegistry | Registering application NOTIFICATIONSERVICE with eureka with status UP
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Saw local status change event StatusChangeEvent [timestamp=1767120810765, current=UP, previous=STARTING]
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | DiscoveryClient_NOTIFICATIONSERVICE/localhost:NotificationService:8083: registering service...
+00:23:30 | INFO  | notificationservice |  | o.a.coyote.http11.Http11NioProtocol | Starting ProtocolHandler ["http-nio-8083"]
+00:23:30 | INFO  | notificationservice |  | o.s.b.w.e.tomcat.TomcatWebServer | Tomcat started on port 8083 (http) with context path '/'
+00:23:30 | INFO  | notificationservice |  | o.s.c.n.e.s.EurekaAutoServiceRegistration | Updating port to 8083
+00:23:30 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | DiscoveryClient_NOTIFICATIONSERVICE/localhost:NotificationService:8083 - registration status: 204
+00:23:31 | INFO  | notificationservice |  | o.s.cloud.commons.util.InetUtils | Cannot determine local hostname
+00:23:31 | INFO  | notificationservice |  | o.a.k.c.consumer.ConsumerConfig | ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-notification-group-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = notification-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.springframework.kafka.support.serializer.ErrorHandlingDeserializer
+
+00:23:31 | INFO  | notificationservice |  | o.a.k.c.t.i.KafkaMetricsCollector | initializing Kafka metrics collector
+00:23:31 | INFO  | notificationservice |  | o.a.kafka.common.utils.AppInfoParser | Kafka version: 3.9.1
+00:23:31 | INFO  | notificationservice |  | o.a.kafka.common.utils.AppInfoParser | Kafka commitId: f745dfdcee2b9851
+00:23:31 | INFO  | notificationservice |  | o.a.kafka.common.utils.AppInfoParser | Kafka startTimeMs: 1767120811974
+00:23:31 | INFO  | notificationservice |  | o.a.k.c.c.i.ClassicKafkaConsumer | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Subscribed to topic(s): transaction-events
+00:23:32 | INFO  | notificationservice |  | c.b.n.NotificationServiceApplication | Started NotificationServiceApplication in 8.213 seconds (process running for 9.077)
+00:23:32 | INFO  | notificationservice |  | o.a.c.c.C.[Tomcat].[localhost].[/] | Initializing Spring DispatcherServlet 'dispatcherServlet'
+00:23:32 | INFO  | notificationservice |  | o.s.web.servlet.DispatcherServlet | Initializing Servlet 'dispatcherServlet'
+00:23:32 | INFO  | notificationservice |  | o.s.web.servlet.DispatcherServlet | Completed initialization in 2 ms
+00:23:32 | INFO  | notificationservice |  | org.apache.kafka.clients.Metadata | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cluster ID: 1W1NU_h5STOCsJCTuNqPvQ
+00:23:32 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+00:23:32 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+00:23:32 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: need to re-join with the given member-id: consumer-notification-group-1-2d89f8a1-aae1-4431-90f5-d59bf906654c
+00:23:32 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+00:23:35 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Successfully joined group with generation Generation{generationId=11, memberId='consumer-notification-group-1-2d89f8a1-aae1-4431-90f5-d59bf906654c', protocol='range'}
+00:23:35 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Finished assignment for group at generation 11: {consumer-notification-group-1-2d89f8a1-aae1-4431-90f5-d59bf906654c=Assignment(partitions=[transaction-events-0])}
+00:23:35 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Successfully synced group in generation Generation{generationId=11, memberId='consumer-notification-group-1-2d89f8a1-aae1-4431-90f5-d59bf906654c', protocol='range'}
+00:23:35 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Notifying assignor about the new Assignment(partitions=[transaction-events-0])
+00:23:35 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerRebalanceListenerInvoker | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Adding newly assigned partitions: transaction-events-0
+00:23:35 | INFO  | notificationservice |  | o.a.k.c.c.internals.ConsumerUtils | Setting offset for partition transaction-events-0 to the committed offset FetchPosition{offset=7, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}
+00:23:35 | INFO  | notificationservice |  | o.s.k.l.KafkaMessageListenerContainer | notification-group: partitions assigned: [transaction-events-0]
+00:24:47 | INFO  | notificationservice | 4f0dc211-87db-494b-9c8e-b01eef707f28 | c.b.n.c.TransactionEventConsumer | Received transaction event com.banking.notificationservice.model.TransactionEvent@79658ba0
+00:24:47 | INFO  | notificationservice | 4f0dc211-87db-494b-9c8e-b01eef707f28 | c.b.n.service.NotificationService |  Notification Sent 
+00:24:47 | INFO  | notificationservice | 4f0dc211-87db-494b-9c8e-b01eef707f28 | c.b.n.service.NotificationService | TransactionId: TXN-20251231-106
+00:24:47 | INFO  | notificationservice | 4f0dc211-87db-494b-9c8e-b01eef707f28 | c.b.n.service.NotificationService | Type: DEPOSIT
+00:24:47 | INFO  | notificationservice | 4f0dc211-87db-494b-9c8e-b01eef707f28 | c.b.n.service.NotificationService | Account: HP4718
+00:24:47 | INFO  | notificationservice | 4f0dc211-87db-494b-9c8e-b01eef707f28 | c.b.n.service.NotificationService | Amount: 10000.0
+00:24:47 | INFO  | notificationservice | 4f0dc211-87db-494b-9c8e-b01eef707f28 | c.b.n.service.NotificationService | Status: SUCCESS
+00:24:47 | INFO  | notificationservice | 4f0dc211-87db-494b-9c8e-b01eef707f28 | c.b.n.service.NotificationService |  Notification delivered successfully 
+00:25:14 | INFO  | notificationservice | 79b07610-1eb4-4568-924c-136b43f1c44f | c.b.n.c.TransactionEventConsumer | Received transaction event com.banking.notificationservice.model.TransactionEvent@cbc5b87
+00:25:14 | INFO  | notificationservice | 79b07610-1eb4-4568-924c-136b43f1c44f | c.b.n.service.NotificationService |  Notification Sent 
+00:25:14 | INFO  | notificationservice | 79b07610-1eb4-4568-924c-136b43f1c44f | c.b.n.service.NotificationService | TransactionId: TXN-20251231-772
+00:25:14 | INFO  | notificationservice | 79b07610-1eb4-4568-924c-136b43f1c44f | c.b.n.service.NotificationService | Type: WITHDRAW
+00:25:14 | INFO  | notificationservice | 79b07610-1eb4-4568-924c-136b43f1c44f | c.b.n.service.NotificationService | Account: HP4718
+00:25:14 | INFO  | notificationservice | 79b07610-1eb4-4568-924c-136b43f1c44f | c.b.n.service.NotificationService | Amount: 8000.0
+00:25:14 | INFO  | notificationservice | 79b07610-1eb4-4568-924c-136b43f1c44f | c.b.n.service.NotificationService | Status: SUCCESS
+00:25:14 | INFO  | notificationservice | 79b07610-1eb4-4568-924c-136b43f1c44f | c.b.n.service.NotificationService |  Notification delivered successfully 
+00:25:42 | INFO  | notificationservice | 699a133f-910f-4ef5-bca0-80c51fe2fac3 | c.b.n.c.TransactionEventConsumer | Received transaction event com.banking.notificationservice.model.TransactionEvent@1d90549
+00:25:42 | INFO  | notificationservice | 699a133f-910f-4ef5-bca0-80c51fe2fac3 | c.b.n.service.NotificationService |  Notification Sent 
+00:25:42 | INFO  | notificationservice | 699a133f-910f-4ef5-bca0-80c51fe2fac3 | c.b.n.service.NotificationService | TransactionId: TXN-20251231-120
+00:25:42 | INFO  | notificationservice | 699a133f-910f-4ef5-bca0-80c51fe2fac3 | c.b.n.service.NotificationService | Type: TRANSFER
+00:25:42 | INFO  | notificationservice | 699a133f-910f-4ef5-bca0-80c51fe2fac3 | c.b.n.service.NotificationService | Account: HP4718
+00:25:42 | INFO  | notificationservice | 699a133f-910f-4ef5-bca0-80c51fe2fac3 | c.b.n.service.NotificationService | Amount: 2000.0
+00:25:42 | INFO  | notificationservice | 699a133f-910f-4ef5-bca0-80c51fe2fac3 | c.b.n.service.NotificationService | Status: SUCCESS
+00:25:42 | INFO  | notificationservice | 699a133f-910f-4ef5-bca0-80c51fe2fac3 | c.b.n.service.NotificationService |  Notification delivered successfully 
+00:26:16 | INFO  | notificationservice |  | o.s.c.n.e.s.EurekaServiceRegistry | Unregistering application NOTIFICATIONSERVICE with eureka with status DOWN
+00:26:16 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Saw local status change event StatusChangeEvent [timestamp=1767120976198, current=DOWN, previous=UP]
+00:26:16 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | DiscoveryClient_NOTIFICATIONSERVICE/localhost:NotificationService:8083: registering service...
+00:26:16 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerRebalanceListenerInvoker | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Revoke previously assigned partitions transaction-events-0
+00:26:16 | INFO  | notificationservice |  | o.s.k.l.KafkaMessageListenerContainer | notification-group: partitions revoked: [transaction-events-0]
+00:26:16 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Member consumer-notification-group-1-2d89f8a1-aae1-4431-90f5-d59bf906654c sending LeaveGroup request to coordinator localhost:9092 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+00:26:16 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+00:26:16 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: consumer pro-actively leaving the group
+00:26:16 | INFO  | notificationservice |  | o.a.k.c.c.i.ClassicKafkaConsumer | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Unsubscribed all topics or patterns and assigned partitions
+00:26:16 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+00:26:16 | INFO  | notificationservice |  | o.a.k.c.c.i.ConsumerCoordinator | [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: consumer pro-actively leaving the group
+00:26:16 | INFO  | notificationservice |  | c.n.d.s.t.d.RedirectingEurekaHttpClient | Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/} exception=I/O error on POST request for "http://localhost:8761/eureka/apps/NOTIFICATIONSERVICE": localhost:8761 failed to respond stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://localhost:8761/eureka/apps/NOTIFICATIONSERVICE": localhost:8761 failed to respond
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:87)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:91)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.core5.http.NoHttpResponseException: localhost:8761 failed to respond
+	at org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:333)
+	at org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:196)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:798)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)
+	at org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:200)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:88)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 21 more
+
+00:26:16 | WARN  | notificationservice |  | c.n.d.s.t.d.RetryableEurekaHttpClient | Request execution failed with message: I/O error on POST request for "http://localhost:8761/eureka/apps/NOTIFICATIONSERVICE": localhost:8761 failed to respond
+00:26:16 | INFO  | notificationservice |  | c.n.d.s.t.d.RedirectingEurekaHttpClient | Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on POST request for "http://localhost:8761/eureka/apps/NOTIFICATIONSERVICE": Connect to http://localhost:8761 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://localhost:8761/eureka/apps/NOTIFICATIONSERVICE": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:87)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:215)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:88)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 22 more
+
+00:26:16 | WARN  | notificationservice |  | c.n.d.s.t.d.RetryableEurekaHttpClient | Request execution failed with message: I/O error on POST request for "http://localhost:8761/eureka/apps/NOTIFICATIONSERVICE": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+00:26:16 | WARN  | notificationservice |  | c.netflix.discovery.DiscoveryClient | DiscoveryClient_NOTIFICATIONSERVICE/localhost:NotificationService:8083 - registration failed Cannot execute request on any known server
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:26:16 | WARN  | notificationservice |  | c.n.discovery.InstanceInfoReplicator | There was a problem with the instance info replicator
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:26:16 | INFO  | notificationservice |  | o.a.kafka.common.metrics.Metrics | Metrics scheduler closed
+00:26:16 | INFO  | notificationservice |  | o.a.kafka.common.metrics.Metrics | Closing reporter org.apache.kafka.common.metrics.JmxReporter
+00:26:16 | INFO  | notificationservice |  | o.a.kafka.common.metrics.Metrics | Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+00:26:16 | INFO  | notificationservice |  | o.a.kafka.common.metrics.Metrics | Metrics reporters closed
+00:26:16 | INFO  | notificationservice |  | o.a.kafka.common.utils.AppInfoParser | App info kafka.consumer for consumer-notification-group-1 unregistered
+00:26:16 | INFO  | notificationservice |  | o.s.k.l.KafkaMessageListenerContainer | notification-group: Consumer stopped
+00:26:16 | INFO  | notificationservice |  | o.s.b.w.e.tomcat.GracefulShutdown | Commencing graceful shutdown. Waiting for active requests to complete
+00:26:16 | INFO  | notificationservice |  | o.s.b.w.e.tomcat.GracefulShutdown | Graceful shutdown complete
+00:26:16 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Shutting down DiscoveryClient ...
+00:26:19 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Unregistering ...
+00:26:19 | INFO  | notificationservice |  | c.n.d.s.t.d.RedirectingEurekaHttpClient | Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on DELETE request for "http://localhost:8761/eureka/apps/NOTIFICATIONSERVICE/localhost:NotificationService:8083": Connect to http://localhost:8761 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on DELETE request for "http://localhost:8761/eureka/apps/NOTIFICATIONSERVICE/localhost:NotificationService:8083": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.cancel(RestTemplateEurekaHttpClient.java:100)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:203)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:196)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:387)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:134)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:212)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:798)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:748)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1499)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:707)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1492)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1222)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1183)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:179)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1129)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:215)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:88)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$2(RestTemplateTransportClientFactory.java:145)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 38 more
+
+00:26:19 | WARN  | notificationservice |  | c.n.d.s.t.d.RetryableEurekaHttpClient | Request execution failed with message: I/O error on DELETE request for "http://localhost:8761/eureka/apps/NOTIFICATIONSERVICE/localhost:NotificationService:8083": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+00:26:19 | ERROR | notificationservice |  | c.netflix.discovery.DiscoveryClient | DiscoveryClient_NOTIFICATIONSERVICE/localhost:NotificationService:8083 - de-registration failedCannot execute request on any known server
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:203)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:196)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:387)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:134)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:212)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:798)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:748)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1499)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:707)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1492)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1222)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1183)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:179)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1129)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+00:26:19 | INFO  | notificationservice |  | c.netflix.discovery.DiscoveryClient | Completed shut down of DiscoveryClient
